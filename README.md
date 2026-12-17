@@ -5,7 +5,7 @@
 **Selected Framework:** Nuxt.js (Nuxt 3 — Static Site Generation)
 
 **Live Website:**  
-https://ronneljefferson61.github.io/pangasinan-heritage-digital-showcase/
+https://ronneljefferson61-maker.github.io/pangasinan-heritage-digital-showcase/
 
 ---
 
