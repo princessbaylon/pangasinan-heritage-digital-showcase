@@ -97,6 +97,7 @@ a {
   display: flex;
   flex-direction: column;
   background: linear-gradient(180deg, #fff 0%, #fff7fa 52%, #fff 100%);
+  overflow-x: clip;
 }
 
 main {

@@ -19,7 +19,6 @@ function closeMenu() {
     <NuxtLink
       to="/"
       class="brand"
-      aria-label="Pangasinan Heritage Digital Showcase — Home"
       @click="closeMenu"
     >
       <span class="brandIcon" aria-hidden="true">✿</span>

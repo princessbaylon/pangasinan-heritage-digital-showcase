@@ -41,7 +41,7 @@
         </AtomsBaseButton>
 
         <AtomsBaseButton to="/about" variant="secondary">
-          Learn More
+          About Pangasinan
         </AtomsBaseButton>
       </div>
     </div>
