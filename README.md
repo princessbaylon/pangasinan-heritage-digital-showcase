@@ -1,11 +1,11 @@
 # The Pangasinan Heritage Digital Showcase
 
 **Project Title:** The Pangasinan Heritage Digital Showcase  
-**Student Name:** Princess  
+**Student Name:** Princess Baylon  
 **Selected Framework:** Nuxt.js (Nuxt 3 — Static Site Generation)
 
 **Live Website:**  
-https://ronneljefferson61-maker.github.io/pangasinan-heritage-digital-showcase/
+https://princessbaylon.github.io/pangasinan-heritage-digital-showcase/
 
 ---
 
